@@ -9,7 +9,7 @@ int main()
 {
     const int max_str_size = 128; // 7 OCT byte
     char str[max_str_size];
-    int i;
+    int i, vowels = 0;
     printf("Enter your string: ");
     fgets(str, max_str_size, stdin); // fgets() keeps the '\n' of the enter click means the size will encrease by +1
 
@@ -21,11 +21,13 @@ int main()
             str[i] == 'o' || str[i] == 'O' ||
             str[i] == 'u' || str[i] == 'U' ||
             str[i] == 'y' || str[i] == 'Y' ||
-            str[i] == 'W' || str[i] == 'W' ||
+            str[i] == 'w' || str[i] == 'W'
         ) {
-
+            vowels++;
         }
     }
+
+    printf("The number of vowels is: %d", vowels);
 
     return 0;
 }

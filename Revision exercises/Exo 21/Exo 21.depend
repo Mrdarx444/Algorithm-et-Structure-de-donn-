@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1768585184 source:c:\users\ryzen\onedrive\desktop\fac informatique\alogrithm\c\exam revision\revision exercises\exo 21\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
